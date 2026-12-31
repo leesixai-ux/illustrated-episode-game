@@ -1,0 +1,40 @@
+# secrets / local config
+.env
+.env.*
+!.env.example
+*.env
+credentials*
+*secret*
+*.pem
+*.key
+
+# runtime data (game progress, generated media, job results)
+app.db
+app.db-*
+blobs/
+shared/**
+!shared/*/
+!shared/*/.gitkeep
+*.log
+*.lock
+
+# build output / dependencies
+node_modules/
+.bun-cache/
+client/dist/
+server/dist/
+.space-build/
+.space-build-cvm/
+.harness/
+audits/
+*.tsbuildinfo*
+
+# python
+__pycache__/
+*.pyc
+
+# generated media anywhere else
+*.wav
+*.mp3
+*.mp4
+*.img
