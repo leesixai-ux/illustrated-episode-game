@@ -1,0 +1,8 @@
+{
+  "description": "一個文字插圖劇集遊戲 space，開始時輸入背景劇情、任務和主角，每一回合生成劇情、選項和情景插圖，並有 reset 按鈕重新開始。",
+  "entry": "client/dist/index.html",
+  "name": "文字插圖劇集遊戲",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "wen-zi-cha-tu-ju-ji-you-xi"
+}
